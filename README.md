@@ -32,6 +32,7 @@ Rust'ı ilk çıktığı zamandan beri hobi olarak kullanıyorum, birkaç küç�
 
 ## CV
 
+- [Tarayıcıda görüntüle: emreture88.github.io](https://emreture88.github.io)
 - [PDF olarak](cv/Emre-Ture-CV.pdf)
 - [HTML olarak](cv/Emre-Ture-CV.html) (indirip tarayıcıda açabilirsiniz)
 
