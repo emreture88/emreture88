@@ -1,6 +1,6 @@
 # Emre Türe
 
-Bursa'da yaşayan bir yazılım geliştiriciyim. 2011'de lisedeyken Elvin Tekstil'de stok takip programı yazarak başladım, o günden beri kod yazıyorum. Son yıllarda işimin büyük kısmı .NET ile kurumsal sistemler kurmak ve bu sistemleri yapay zeka ile daha akıllı hale getirmek.
+Bursa'da yaşayan bir yazılım geliştiriciyim. 2011'de lisedeyken Elvin Tekstil'de stajyer olarak başladım, o günden beri kod yazıyorum. Son yıllarda işimin büyük kısmı .NET ile kurumsal sistemler kurmak ve bu sistemleri yapay zeka ile daha akıllı hale getirmek.
 
 Şu an Harput Holding'de kıdemli yazılım geliştirme uzmanıyım.
 
