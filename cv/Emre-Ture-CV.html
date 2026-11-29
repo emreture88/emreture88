@@ -1,0 +1,410 @@
+<!doctype html>
+<html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Emre Türe CV</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: A4-like sheet. Navy sidebar (identity, contact, skills) + white main column. One hue family (navy) with a single gold accent. Deliberately single light theme: a printable paper document. */
+:root{
+  --ink:#16222e;
+  --muted:#5f6b78;
+  --paper:#ffffff;
+  --ground:#eef1f5;
+  --navy:#13294b;
+  --navy-2:#1d3a66;
+  --navy-3:#2c5288;
+  --tint:#f2f5fa;
+  --tint-2:#e4eaf3;
+  --gold:#c9a24b;
+  --gold-soft:#f6efdd;
+  --side-ink:#eef2f8;
+  --side-muted:#a7b6cc;
+  --line:#dde3ec;
+  --f-display:"Sora", "Segoe UI", system-ui, sans-serif;
+  --f-body:"Inter", "Segoe UI", system-ui, sans-serif;
+  --f-mono:"JetBrains Mono", ui-monospace, Menlo, monospace;
+  color-scheme: light;
+}
+*{box-sizing:border-box}
+body{background:var(--ground);color:var(--ink);font-family:var(--f-body);font-size:14.2px;line-height:1.55;
+  padding-left:max(16px, env(safe-area-inset-left, 0px));padding-right:max(16px, env(safe-area-inset-right, 0px));padding-block:32px}
+.sheet{max-width:1080px;margin:0 auto;background:var(--paper);display:grid;grid-template-columns:320px 1fr;
+  border-radius:16px;overflow:hidden;box-shadow:0 20px 50px -24px rgba(19,41,75,.4)}
+h1,h2,h3{font-family:var(--f-display);text-wrap:balance;margin:0}
+a{color:inherit}
+
+/* Sidebar */
+aside{background:var(--navy);color:var(--side-ink);padding:38px 28px;display:flex;flex-direction:column;gap:28px;min-width:0}
+.photo-wrap{width:180px;height:180px;margin:0 auto;border-radius:50%;padding:4px;background:var(--gold);
+  box-shadow:0 12px 30px -10px rgba(0,0,0,.55)}
+.photo-clip{width:100%;height:100%;border-radius:50%;overflow:hidden;border:4px solid var(--navy);background:var(--navy-2)}
+.photo{width:100%;height:100%;object-fit:cover;display:block;transform:scale(1.13);
+  filter:brightness(1.07) contrast(1.06) saturate(1.08)}
+.name{text-align:center}
+.name h1{font-size:30px;font-weight:800;letter-spacing:-.01em;color:#fff}
+.name .role{margin-top:8px;color:var(--gold);font-weight:600;font-size:13px;letter-spacing:.03em;line-height:1.5}
+.side-h{font-family:var(--f-display);font-size:11.5px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);margin-bottom:12px;display:flex;align-items:center;gap:8px}
+.side-h::after{content:"";flex:1;height:1px;background:rgba(167,182,204,.3)}
+.contact{list-style:none;margin:0;padding:0;display:grid;gap:9px;font-size:13.2px}
+.contact li{display:grid;grid-template-columns:22px 1fr;gap:8px;align-items:start;word-break:break-word}
+.contact svg{width:16px;height:16px;margin-top:3px;stroke:var(--gold);fill:none;stroke-width:2}
+.contact a{text-decoration:none;border-bottom:1px dotted rgba(238,242,248,.35)}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chip{font-family:var(--f-mono);font-size:11.2px;padding:4px 9px;border-radius:999px;background:var(--navy-2);color:var(--side-ink)}
+.chip.key{background:transparent;border:1px solid var(--gold);color:var(--gold)}
+.skill-group{display:grid;gap:8px}
+.skill-group + .skill-group{margin-top:14px}
+.skill-group .lbl{font-size:12px;color:var(--side-muted);font-weight:600}
+.facts{display:grid;grid-template-columns:auto 1fr;gap:6px 14px;font-size:13px;margin:0}
+.facts dt{color:var(--side-muted)} .facts dd{margin:0}
+.meter{display:grid;gap:10px;font-size:13px}
+.meter div{display:grid;gap:4px}
+.meter .bar{height:5px;border-radius:3px;background:var(--navy-2);overflow:hidden}
+.meter .bar i{display:block;height:100%;background:var(--gold)}
+.side-note{font-size:12.8px;color:var(--side-muted);margin:0}
+.side-note b{color:var(--side-ink);font-weight:600}
+
+/* Main */
+main{padding:42px 46px;display:flex;flex-direction:column;gap:34px;min-width:0}
+.sec-h{display:flex;align-items:baseline;gap:12px;margin-bottom:16px;padding-bottom:8px;border-bottom:2px solid var(--tint-2)}
+.sec-h h2{font-size:18.5px;font-weight:700;color:var(--navy)}
+.sec-h .tag{margin-left:auto;font-family:var(--f-mono);font-size:11px;background:var(--gold-soft);color:#7a5a12;padding:3px 8px;border-radius:6px}
+.lead{font-size:15.3px;max-width:70ch;margin:0 0 10px}
+.lead strong{color:var(--navy-3)}
+p{margin:0 0 10px;max-width:72ch}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:16px}
+.stat{background:var(--tint);border-radius:12px;padding:12px 14px}
+.stat b{display:block;font-family:var(--f-display);font-size:22px;font-weight:800;color:var(--navy);font-variant-numeric:tabular-nums;line-height:1.1}
+.stat span{font-size:12px;color:var(--muted)}
+
+/* AI block */
+.ai{background:var(--tint);border-radius:16px;padding:24px}
+.ai .sec-h{border-bottom-color:var(--tint-2)}
+.ai-intro{margin-bottom:14px}
+.ai-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.ai-card{background:#fff;border-radius:12px;padding:14px 16px;border:1px solid var(--line)}
+.ai-card h3{font-size:13.8px;font-weight:700;margin-bottom:5px;color:var(--navy)}
+.ai-card p{font-size:12.9px;color:#3c4957;margin:0}
+.flow{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:16px;font-size:12.6px}
+.flow span{background:#fff;border:1px solid var(--line);border-radius:8px;padding:6px 10px;font-weight:500;color:var(--navy)}
+.flow em{font-style:normal;color:var(--gold);font-weight:700}
+
+/* Timeline */
+.tl{position:relative;padding-left:26px;display:grid;gap:22px}
+.tl::before{content:"";position:absolute;left:6px;top:6px;bottom:6px;width:2px;background:var(--tint-2)}
+.job{position:relative}
+.job::before{content:"";position:absolute;left:-26px;top:5px;width:14px;height:14px;border-radius:50%;background:#fff;border:3px solid var(--navy-3)}
+.job.now::before{background:var(--gold);border-color:var(--gold);box-shadow:0 0 0 5px var(--gold-soft)}
+.job-top{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 14px;align-items:baseline}
+.job h3{font-size:15.2px;font-weight:700;color:var(--ink)}
+.when{font-family:var(--f-mono);font-size:11.8px;color:var(--muted);white-space:nowrap}
+.org{color:var(--navy-3);font-weight:600;font-size:13.4px;margin:2px 0 6px}
+.org .sector{color:var(--muted);font-weight:500}
+.job p{font-size:13.6px;margin-bottom:6px}
+.job ul{margin:0;padding-left:18px;display:grid;gap:3px;font-size:13.6px}
+.job ul li::marker{color:var(--gold)}
+.stack{display:flex;flex-wrap:wrap;gap:5px;margin-top:8px}
+.stack span{font-family:var(--f-mono);font-size:10.8px;padding:2px 7px;border-radius:6px;background:var(--tint);color:var(--navy-2)}
+.badge{font-family:var(--f-mono);font-size:10.5px;background:var(--gold);color:#fff;padding:2px 7px;border-radius:6px;margin-left:8px;vertical-align:2px}
+.result{font-size:13.2px;color:var(--muted);margin-top:6px;font-style:italic}
+
+/* Projects */
+.pgroup + .pgroup{margin-top:18px}
+.pgroup-h{font-family:var(--f-display);font-size:12px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin-bottom:10px}
+.proj{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+.pcard{border:1px solid var(--line);border-left:3px solid var(--navy-3);border-radius:10px;padding:12px 14px}
+.pcard.gold{border-left-color:var(--gold)}
+.pcard h3{font-size:13.6px;font-weight:700;margin-bottom:3px;color:var(--ink)}
+.pcard p{font-size:12.8px;color:#3c4957;margin:0 0 5px}
+.pcard .meta{font-family:var(--f-mono);font-size:10.8px;color:var(--muted)}
+
+/* Services */
+.svc{display:grid;grid-template-columns:repeat(2,1fr);gap:8px 22px}
+.svc div{padding:8px 0;border-bottom:1px dashed var(--line)}
+.svc b{display:block;font-size:13.4px;color:var(--navy)}
+.svc span{font-size:12.6px;color:var(--muted)}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:14px;counter-reset:s}
+.steps div{background:var(--tint);border-radius:10px;padding:10px 12px;font-size:12.6px;counter-increment:s}
+.steps div::before{content:counter(s);display:inline-grid;place-items:center;width:20px;height:20px;border-radius:50%;background:var(--navy);color:#fff;font-size:11px;font-weight:700;margin-right:6px}
+.steps b{color:var(--navy)}
+
+.two{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+.edu{display:grid;gap:12px}
+.edu div b{display:block;font-family:var(--f-display);font-size:14px;color:var(--ink)}
+.edu div span{font-size:12.8px;color:var(--muted);display:block}
+.certs{list-style:none;margin:0;padding:0;display:grid;gap:8px;font-size:13.2px}
+.certs li{display:grid;grid-template-columns:1fr auto;gap:2px 10px;border-bottom:1px dashed var(--line);padding-bottom:7px}
+.certs li b{font-weight:600}
+.certs li small{grid-column:1;color:var(--muted);font-size:12px}
+.certs li span{font-family:var(--f-mono);font-size:11.2px;color:var(--muted);white-space:nowrap}
+.refs{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.refs div{background:var(--tint);border-radius:10px;padding:12px 14px;font-size:12.8px}
+.refs b{display:block;color:var(--navy);font-size:13.4px}
+.refs span{color:var(--muted)}
+.foot{font-size:12.4px;color:var(--muted);margin-top:10px}
+
+:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+
+@media (max-width:900px){
+  .sheet{grid-template-columns:1fr}
+  main,aside{padding:30px 22px}
+  .stats,.steps{grid-template-columns:repeat(2,1fr)}
+  .ai-grid{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:600px){
+  .ai-grid,.proj,.two,.svc,.refs{grid-template-columns:1fr}
+  body{padding-block:16px}
+}
+@media print{
+  @page{size:A4;margin:0}
+  body{background:#fff;padding:0}
+  .sheet{box-shadow:none;border-radius:0;max-width:none;grid-template-columns:235px 1fr;font-size:12.4px}
+  aside{padding:28px 18px;gap:22px}
+  main{padding:30px 30px;gap:24px}
+  .photo-wrap{width:150px;height:150px}
+  .name h1{font-size:25px}
+  .ai-grid{grid-template-columns:1fr 1fr}
+  .steps{grid-template-columns:1fr 1fr}
+  .sec-h h2{font-size:16.5px}
+  .job,.pcard,.ai-card,.refs div,.steps div{break-inside:avoid}
+  *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+}
+</style>
+
+</head><body>
+<div class="sheet">
+  <aside>
+    <div class="photo-wrap"><div class="photo-clip"><img class="photo" src="data:image/jpeg;base64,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" alt="Emre Türe"></div></div>
+    <div class="name">
+      <h1>Emre Türe</h1>
+      <div class="role">Kıdemli Yazılım Geliştirme Uzmanı<br>Yapay Zeka Destekli Yazılım · Danışman</div>
+    </div>
+
+    <section>
+      <div class="side-h">İletişim</div>
+      <ul class="contact">
+        <li><svg viewBox="0 0 24 24"><path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg><span>Bursa, Türkiye · uzaktan / yerinde</span></li>
+        <li><svg viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg><span>+90 (543) 476 66 94</span></li>
+        <li><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><span>emreture1996@gmail.com</span></li>
+        <li><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg><a href="https://www.emreture.com">www.emreture.com</a></li>
+        <li><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 10v7M8 7v.01M12 17v-4a2 2 0 0 1 4 0v4M12 10v7"/></svg><a href="https://www.linkedin.com/in/emreture5098b0b7/">linkedin.com/in/emreture</a></li>
+        <li><svg viewBox="0 0 24 24"><path d="M9 19c-4 1.5-4-2-6-2.5M15 21v-3.5a3 3 0 0 0-.8-2.3c2.7-.3 5.5-1.3 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.3 4.3 0 0 0-.1-3.2s-1-.3-3.3 1.3a11.4 11.4 0 0 0-6 0C6.7 2.5 5.7 2.8 5.7 2.8a4.3 4.3 0 0 0-.1 3.2 4.6 4.6 0 0 0-1.3 3.2c0 4.6 2.8 5.7 5.5 6a3 3 0 0 0-.8 2.3V21"/></svg><a href="https://github.com/emreture88">github.com/emreture88</a></li>
+      </ul>
+    </section>
+
+    <section>
+      <div class="side-h">Yetkinlikler</div>
+      <div class="skill-group"><div class="lbl">Yapay Zeka</div>
+        <div class="chips"><span class="chip key">AI Asistanları</span><span class="chip key">LLM Entegrasyonu</span><span class="chip key">Veritabanından Öğrenme</span><span class="chip key">Doğal Dil → SQL</span><span class="chip key">Prompt Mühendisliği</span><span class="chip key">Görev Otomasyonu</span><span class="chip key">OpenAI</span><span class="chip key">Ollama</span><span class="chip key">Qdrant</span><span class="chip">Vektör Veritabanı</span><span class="chip">Python</span><span class="chip">Keras</span><span class="chip">CNN</span><span class="chip">KNN</span><span class="chip">Derin Öğrenme</span><span class="chip">Görüntü İşleme</span><span class="chip">Spyder</span></div></div>
+      <div class="skill-group"><div class="lbl">Backend &amp; .NET</div>
+        <div class="chips"><span class="chip">C#</span><span class="chip">.NET 5 / Core</span><span class="chip">ASP.NET Web API</span><span class="chip">ASP.NET MVC</span><span class="chip">EF Core</span><span class="chip">Dapper</span><span class="chip">ServiceStack</span><span class="chip">Rust</span><span class="chip">Windows Service</span><span class="chip">OOP</span></div></div>
+      <div class="skill-group"><div class="lbl">Veri, Arama &amp; Mesajlaşma</div>
+        <div class="chips"><span class="chip">Kafka</span><span class="chip">RabbitMQ</span><span class="chip">Redis</span><span class="chip">Memcached</span><span class="chip">SQL Server</span><span class="chip">PostgreSQL</span><span class="chip">MongoDB</span><span class="chip">Elasticsearch</span><span class="chip">Kibana</span><span class="chip">Apache Solr</span></div></div>
+      <div class="skill-group"><div class="lbl">Mimari &amp; Altyapı</div>
+        <div class="chips"><span class="chip">Mikroservis</span><span class="chip">SOLID</span><span class="chip">Design Patterns</span><span class="chip">Unit Test</span><span class="chip">Performans Analizi</span><span class="chip">DevOps</span><span class="chip">AWS</span><span class="chip">Ağ Güvenliği</span></div></div>
+      <div class="skill-group"><div class="lbl">Arayüz &amp; Endüstri</div>
+        <div class="chips"><span class="chip">DevExpress</span><span class="chip">DevExtreme</span><span class="chip">jQuery</span><span class="chip">Modbus</span><span class="chip">Endüstri 4.0</span></div></div>
+    </section>
+
+    <section>
+      <div class="side-h">Diller</div>
+      <div class="meter">
+        <div><span>Türkçe · ana dil</span><div class="bar"><i style="width:100%"></i></div></div>
+        <div><span>İngilizce · iyi</span><div class="bar"><i style="width:70%"></i></div></div>
+      </div>
+    </section>
+
+    <section>
+      <div class="side-h">Kişisel</div>
+      <dl class="facts"><dt>Doğum</dt><dd>1996</dd><dt>Uyruk</dt><dd>T.C.</dd><dt>Askerlik</dt><dd>Yapıldı</dd><dt>Ehliyet</dt><dd>B</dd></dl>
+    </section>
+
+    <section>
+      <div class="side-h">Rust</div>
+      <p class="side-note"><b>İlk çıktığı günden beri</b> hobi olarak kullanıyorum ve birkaç basit freelance proje geliştirdim. Geleceğin dili olarak görüyorum; veri ve biyomedikal yazılımların performans kritik parçalarında kullanmayı hedefliyorum.</p>
+    </section>
+  </aside>
+
+  <main>
+    <section>
+      <div class="sec-h"><h2>Profesyonel Özet</h2></div>
+      <p class="lead">Kurumsal <strong>.NET</strong> sistemlerini <strong>yapay zeka</strong> ile daha akıllı hale getiren, 10 yılı aşkın deneyime sahip bir yazılım geliştiricisiyim. Prompt ile görev yapan, işleri otomatik yürüten yapay zeka asistanları geliştiriyorum. Bu asistanlar her kullanıcıdan ayrı ayrı öğreniyor, daha pratik çalışma yolunu öneriyor ve bir sorun oluşmadan önce haber veriyor.</p>
+      <p>Redis, ServiceStack, RabbitMQ, Kafka ve Elasticsearch ile kurumsal düzeyde yüksek performanslı ve ölçeklenebilir sistemler tasarladım. Tasarım kalıplarını ve SOLID prensiplerini rehber edinir, her projede kapsamlı test ve performans ölçümü yaparım.</p>
+      <p>Takım liderliği yaptım, şirket içi framework'ler kurdum ve ekiplerin gelişimini destekledim. Sürekli öğrenmeyi, teknik kitapları ve sektörün en iyi uygulamalarını takip etmeyi iş yapışımın parçası olarak görüyorum.</p>
+      <div class="stats">
+        <div class="stat"><b>10+</b><span>yıl deneyim</span></div>
+        <div class="stat"><b>15M</b><span>günlük kayıt işleyen sistem</span></div>
+        <div class="stat"><b>20+</b><span>proje ve entegrasyon</span></div>
+        <div class="stat"><b>6</b><span>sektör</span></div>
+      </div>
+    </section>
+
+    <section class="ai">
+      <div class="sec-h"><h2>Yapay Zeka ile Akıllı Uygulamalar</h2><span class="tag">güncel odak</span></div>
+      <p class="ai-intro">Yapay zekayı ayrı bir deney olarak değil, ekiplerin her gün kullandığı programların içine yerleştiriyorum. Amaç: veriye daha hızlı ulaşmak, tekrarlayan işi azaltmak, daha iyi karar almak.</p>
+      <div class="ai-grid">
+        <div class="ai-card"><h3>İşleri otomatik yapan asistanlar</h3><p>Kullanıcı prompt ile görevi yazıyor, asistan işi programın içinde kendisi yürütüyor. Tekrarlayan iş yükü ortadan kalkıyor.</p></div>
+        <div class="ai-card"><h3>Kişiye özel öğrenme (Qdrant)</h3><p>Her kullanıcının veri giriş alışkanlığını Qdrant vektör veritabanında öğreniyor: “Bu veriyi böyle giriyorsun, şöyle girersen daha pratik olur.”</p></div>
+        <div class="ai-card"><h3>Sorun olmadan önce uyarı</h3><p>Öğrendiği kalıplardan sapmaları yakalıyor; hatalı giriş veya oluşacak bir sorun için kullanıcıyı önceden uyarıyor.</p></div>
+        <div class="ai-card"><h3>Veritabanından öğrenme</h3><p>Şemayı, tablo ilişkilerini ve iş kurallarını yapay zekaya öğretiyorum; kullanıcı SQL bilmeden doğal dille rapor alıyor.</p></div>
+        <div class="ai-card"><h3>.NET entegrasyonu</h3><p>OpenAI bulut modellerini ve Ollama ile yerelde çalışan modelleri C# uygulamalarına güvenli, ölçeklenebilir biçimde bağlıyorum. Hassas veri şirket dışına çıkmadan işlenebiliyor.</p></div>
+        <div class="ai-card"><h3>Makine öğrenmesi &amp; sağlık</h3><p>Keras ile sınıflandırma, tahmin ve görüntü işleme (CNN, KNN); doktor kontrolünde tanıya destek modelleri.</p></div>
+      </div>
+      <div class="flow"><span>Kullanıcı prompt yazar</span><em>→</em><span>Asistan görevi yürütür</span><em>→</em><span>Kişi bazlı öğrenir (Qdrant)</span><em>→</em><span>Daha pratik yolu önerir</span><em>→</em><span>Sorundan önce uyarır</span></div>
+    </section>
+
+    <section>
+      <div class="sec-h"><h2>İş Deneyimi</h2></div>
+      <div class="tl">
+        <div class="job now">
+          <div class="job-top"><h3>Kıdemli Yazılım Geliştirme Uzmanı<span class="badge">HALEN</span></h3><span class="when">Tem 2023 – Halen</span></div>
+          <div class="org">Harput Holding – Tekstil San. Tic. Ltd. Şti. <span class="sector">· Tekstil · Tam zamanlı</span></div>
+          <ul>
+            <li>Tekstil üretimi ve iş süreçleri için kurumsal yazılımlar geliştiriyorum.</li>
+            <li>Prompt ile görev alan ve işleri otomatik yürüten yapay zeka asistanları geliştirdim.</li>
+            <li>Qdrant ile her kullanıcının veri giriş biçimini öğrenen, daha pratik giriş yolunu öneren asistan kurdum.</li>
+            <li>Bir sorun oluşmadan önce kullanıcıyı uyaran, önleyici (proaktif) kontrol mekanizması ekledim.</li>
+            <li>Şirket veritabanlarını yapay zekaya öğreterek SQL bilmeden rapor alınabilen çözümler kuruyorum.</li>
+          </ul>
+          <div class="stack"><span>C#</span><span>.NET</span><span>OpenAI</span><span>Ollama</span><span>Prompt Mühendisliği</span><span>Qdrant</span><span>Python</span><span>SQL Server</span></div>
+        </div>
+        <div class="job">
+          <div class="job-top"><h3>Kıdemli Yazılım Geliştirme Mühendisi</h3><span class="when">Kas 2022 – Tem 2023</span></div>
+          <div class="org">Matlı A.Ş. <span class="sector">· Hizmet · Tam zamanlı</span></div>
+          <ul><li>Hizmet sektörü için kurumsal yazılım geliştirme ve bakım.</li></ul>
+        </div>
+        <div class="job">
+          <div class="job-top"><h3>Yazılım Uzmanı &amp; Takım Lideri</h3><span class="when">Ağu 2021 – Kas 2022</span></div>
+          <div class="org">End Solution / End Çözüm Danışmanlık <span class="sector">· Otomotiv · Tam zamanlı</span></div>
+          <p>Ekibin daha verimli çalışması ve performanslı projeler üretmesi için şirket içi yazılım geliştirme çerçevesini (framework) tasarlayıp uygulamaya koydum.</p>
+          <ul>
+            <li><b>Makinelerden veri okuma:</b> üretim hattındaki makine ve robotlardan gerçek zamanlı veri toplama altyapısı.</li>
+            <li><b>Punto kaynak robotları:</b> günde 15 milyon kayıt işleyen veri okuma sistemi ve analiz için özel arayüz.</li>
+            <li><b>Nordson macunlama robotları:</b> üretim verisinin okunması ve işlenmesi.</li>
+            <li><b>Makine öğrenmesi:</b> CNN ve KNN algoritmaları için birim testleri; analiz süreçlerinin optimizasyonu.</li>
+            <li>Büyük veri akışı için Kafka, log ve düşük hacim için RabbitMQ ile veri mimarisi.</li>
+          </ul>
+          <div class="stack"><span>.NET 5</span><span>EF Core</span><span>Dapper</span><span>Kafka</span><span>RabbitMQ</span><span>Elasticsearch</span><span>MongoDB</span><span>PostgreSQL</span><span>SQL Server</span><span>Python</span><span>DevExpress</span><span>DevExtreme</span></div>
+          <div class="result">Sonuç: Üretim süreçlerini iyileştiren, büyük veri işleyebilen sistemler; ekibin sürekli gelişimi.</div>
+        </div>
+        <div class="job">
+          <div class="job-top"><h3>Yazılım Uzmanı · AR-GE Departmanı</h3><span class="when">Şub 2018 – Ağu 2021</span></div>
+          <div class="org">Harput Holding <span class="sector">· Ev Tekstili · Tam zamanlı</span></div>
+          <p>Holding bünyesindeki iç ve dış projelerden sorumlu oldum; projeler büyüdükçe mikroservis mimarisine dönüşümü başlattım.</p>
+          <ul>
+            <li>Geliştirmeyi hızlandıran holding geneli mimari ve framework.</li>
+            <li>Yurt içi ve yurt dışı müşteriler için B2C mimarisi ve WebAPI servisleri.</li>
+            <li>Üretim, sevkiyat ve pazarlamayı kapsayan tam kapsamlı iplik fabrikası yazılımı.</li>
+            <li>Danışman firmaların kullandığı WebAPI'ler.</li>
+            <li>Modbus protokolü ile enerji izleme sistemi entegrasyonu.</li>
+            <li>Grup şirketlerinin verisini tek merkezde toplayan mikroservis altyapısı.</li>
+          </ul>
+          <div class="stack"><span>.NET 5</span><span>EF Core</span><span>Dapper</span><span>Redis</span><span>RabbitMQ</span><span>MongoDB</span><span>SQL Server</span><span>Python</span><span>DevExpress</span><span>Modbus</span></div>
+        </div>
+        <div class="job">
+          <div class="job-top"><h3>Yazılım Geliştirme Elemanı</h3><span class="when">May 2017 – Mar 2018</span></div>
+          <div class="org">Ayen Software <span class="sector">· E-ticaret · Bursa</span></div>
+          <ul>
+            <li>GittiGidiyor, N11, Hepsiburada, Sahibinden, Cimri pazaryeri entegrasyonları.</li>
+            <li>PrestaShop'a özel entegrasyon ve UPS Kargo ile kargo takibinin otomasyonu.</li>
+            <li>Mevcut entegrasyon hatalarının giderilmesi ve yeni müşteri kurulumlarının yönetimi.</li>
+          </ul>
+        </div>
+        <div class="job">
+          <div class="job-top"><h3>Yazılım Geliştirme Elemanı</h3><span class="when">Ağu 2016 – May 2017</span></div>
+          <div class="org">Threecolor® Danışman Yazılım ve Bilgisayar Hizmetleri <span class="sector">· Alüminyum · Bursa</span></div>
+          <ul><li>Fabrikalar için web tabanlı (MVC) yönetim paneli ve termik üretim paneli.</li><li>Mail ve yedek kontrollerini otomatikleştiren Windows servisi.</li></ul>
+        </div>
+        <div class="job">
+          <div class="job-top"><h3>Yazılım Geliştirme Uzmanı</h3><span class="when">Haz 2015 – Haz 2016</span></div>
+          <div class="org">Freelance <span class="sector">· Sağlık &amp; Yapay Zeka · Proje bazlı</span></div>
+          <ul><li>Müşteriler için prompt ile görev yapan, işleri otomatik yürüten yapay zeka asistanları.</li><li>Akciğer ve meme kanseri tanı çalışmaları, B12 ve D vitamini eksikliği tespiti, kan tahlili yorumlama.</li><li>Image Search API; beyin üzerine süren araştırmalar.</li><li>Rust ile hobi amaçlı başlayıp küçük ölçekli freelance projeler.</li></ul>
+        </div>
+        <div class="job">
+          <div class="job-top"><h3>Yazılım Stajyeri</h3><span class="when">2011 – 2015</span></div>
+          <div class="org">Bayt Yazılım Evi · Elvin Tekstil <span class="sector">· Bursa</span></div>
+          <ul><li>Bayt Yazılım Evi (2015): MVC ile modül hesaplama yazılımı.</li><li>Elvin Tekstil (2011–2012): personel ve stok takip yazılımları. Yazılım yolculuğum burada, lisedeyken başladı.</li></ul>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="sec-h"><h2>Öne Çıkan Projeler</h2></div>
+      <div class="pgroup">
+        <div class="pgroup-h">Yapay zeka &amp; sağlık</div>
+        <div class="proj">
+          <div class="pcard gold"><h3>Görev Otomasyon Asistanları</h3><p>Prompt ile verilen görevleri programın içinde otomatik yürüten asistanlar.</p><div class="meta">C# · .NET · OpenAI · Ollama · Harput Holding &amp; Freelance</div></div>
+          <div class="pcard gold"><h3>Kişiye Özel Öğrenen Asistan</h3><p>Kullanıcının veri giriş alışkanlığını öğrenir, daha pratik yolu önerir, sorun öncesi uyarır.</p><div class="meta">Qdrant · OpenAI · Ollama · .NET · Harput Holding</div></div>
+          <div class="pcard gold"><h3>DBSchemaSense · Veritabanından Öğrenen Sorgu Asistanı</h3><p>Veritabanı şemasını Qdrant'a gömer, doğal dildeki soruyu ilgili tablolarla eşleştirip Ollama ile SQL üretir. Tamamen yerelde çalışır. <a href="https://github.com/emreture88/DBSchemaSense">github.com/emreture88/DBSchemaSense</a></p><div class="meta">Python · MySQL · Qdrant · Ollama · OpenAI</div></div>
+          <div class="pcard gold"><h3>Zatürre (Pnömoni) Tahmini</h3><p>Derin ve makine öğrenmesi ile tahmin; doktor kontrolünde yapıldı.</p><div class="meta">Python · Keras · Mayıs 2020</div></div>
+          <div class="pcard gold"><h3>Biyomedikal Cihaz Yazılımı</h3><p>Cihaz verisini toplayan ve yorumlayan yazılım ve yapay zeka.</p><div class="meta">Python · .NET · devam ediyor</div></div>
+          <div class="pcard gold"><h3>B12 Tespiti, Kanser Tanısı, Kan Tahlili</h3><p>B12 eksikliği kontrolü (Mart 2020, doktor kontrolünde), akciğer ve meme kanseri tanı desteği, kan tahlili yorumlama.</p><div class="meta">Python · Keras · ML · Ar-Ge</div></div>
+        </div>
+      </div>
+      <div class="pgroup">
+        <div class="pgroup-h">Kurumsal &amp; endüstriyel</div>
+        <div class="proj">
+          <div class="pcard"><h3>Punto Kaynak Robot Verisi</h3><p>Günde 15 milyon kayıt işleyen toplama ve analiz sistemi.</p><div class="meta">.NET 5 · Kafka · Elasticsearch · DevExpress</div></div>
+          <div class="pcard"><h3>Holding Mikroservis Mimarisi</h3><p>Grup şirketlerinin verisini tek merkezde toplayan altyapı.</p><div class="meta">.NET · RabbitMQ · Redis · 2020</div></div>
+          <div class="pcard"><h3>İplik Fabrikası Yazılımı</h3><p>Üretim, sevkiyat ve pazarlama süreçlerinin tamamı.</p><div class="meta">.NET · EF Core · SQL Server</div></div>
+          <div class="pcard"><h3>Modbus Enerji İzleme</h3><p>Fabrika enerji tüketiminin gerçek zamanlı izlenmesi.</p><div class="meta">Modbus · C#</div></div>
+          <div class="pcard"><h3>Kurumsal Framework</h3><p>İki şirkette ekip verimini artıran ortak geliştirme çerçevesi.</p><div class="meta">SOLID · Design Patterns · 2018–2022</div></div>
+          <div class="pcard"><h3>E-ticaret &amp; Kargo Entegrasyonları</h3><p>7'den fazla pazaryeri ve lojistik entegrasyonu.</p><div class="meta">C# · Web API · 2017–2018</div></div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="sec-h"><h2>Danışmanlık Hizmetleri</h2></div>
+      <div class="svc">
+        <div><b>Yapay zeka ve makine öğrenmesi</b><span>Asistanlar, model geliştirme, .NET entegrasyonu, fizibilite</span></div>
+        <div><b>Yazılım mimarisi ve mikroservis</b><span>Mimari inceleme, teknik borç analizi, dönüşüm yol haritası</span></div>
+        <div><b>Endüstriyel veri ve akıllı fabrika</b><span>Robot ve makine verisi, enerji izleme, gerçek zamanlı panolar</span></div>
+        <div><b>Büyük veri ve yüksek performans</b><span>Kafka, RabbitMQ, Redis, Elasticsearch, darboğaz optimizasyonu</span></div>
+        <div><b>Entegrasyon ve API geliştirme</b><span>Pazaryeri, kargo, B2B/B2C, ASP.NET Web API</span></div>
+        <div><b>Teknik liderlik ve mentorluk</b><span>Kod inceleme, SOLID ve test eğitimi, DevOps iyileştirmeleri</span></div>
+      </div>
+      <div class="steps">
+        <div><b>Keşif</b> · ihtiyacı ve mevcut sistemi anlama</div>
+        <div><b>Analiz</b> · yol haritası ve öncelikler</div>
+        <div><b>Uygulama</b> · ekiple birlikte geliştirme</div>
+        <div><b>Teslim</b> · dokümantasyon ve destek</div>
+      </div>
+    </section>
+
+    <section class="two">
+      <div>
+        <div class="sec-h"><h2>Eğitim</h2></div>
+        <div class="edu">
+          <div><b>Selçuk Üniversitesi</b><span>Akören Ali Rıza Ercan MYO · Bilgisayar Programcılığı (Ön lisans)</span><span>Eyl 2014 – Haz 2018 · Örgün öğretim</span></div>
+          <div><b>Öztimurlar Endüstri Meslek Lisesi</b><span>Veri Tabanı Programcılığı</span><span>Haz 2013</span></div>
+        </div>
+      </div>
+      <div>
+        <div class="sec-h"><h2>Sertifikalar &amp; Eğitimler</h2></div>
+        <ul class="certs">
+          <li><b>Blockchain Developer</b><span>2022</span><small>Miuul</small></li>
+          <li><b>VM Süreçleri ve Amazon Web Servisleri</b><span>2019</span><small>Fpict</small></li>
+          <li><b>DevOps</b><span>2019</span><small>Fpict</small></li>
+          <li><b>Loglama Yönetimi</b><span>2019</span><small>Fpict · Elasticsearch, Kibana, ağ log izleme</small></li>
+          <li><b>Ağ Güvenliği</b><span>2019</span><small>Fpict · ağ protokolleri, sızma testi</small></li>
+          <li><b>ColdFusion</b><span>2019</span><small>Workcube</small></li>
+          <li><b>Advantech Akıllı Fabrika Çözüm Günleri</b><span>2017</span><small>Alitek Teknoloji</small></li>
+        </ul>
+      </div>
+    </section>
+
+    <section>
+      <div class="sec-h"><h2>Referanslar</h2></div>
+      <div class="refs">
+        <div><b>Ender Bakcan</b><span>Veri Tabanı Uzmanı · Elvin Tekstil</span></div>
+        <div><b>Semih Tanış</b><span>Yazılım Mühendisi · Serim</span></div>
+        <div><b>Serdar Sarıoğlu</b><span>Yönetici · Fpict</span></div>
+      </div>
+      <p class="foot">İletişim bilgileri talep halinde paylaşılır.</p>
+    </section>
+  </main>
+</div>
+
+</body></html>
