@@ -170,6 +170,29 @@ p{margin:0 0 10px;max-width:72ch}
   .job,.pcard,.ai-card,.refs div,.steps div{break-inside:avoid}
   *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
 }
+
+/* PDF / yazdırma: sayfa sonunda bölünmeyen düzen */
+@media print{
+  html{background:linear-gradient(to right,var(--navy) 235px,#fff 235px) !important;min-height:8400px;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  body{background:transparent !important;margin:0}
+  .sheet{display:block;background:transparent}
+  .sheet::after{content:"";display:block;clear:both}
+  aside{float:left;width:235px;box-sizing:border-box;background:transparent}
+  main{display:block;margin-left:235px}
+  main > section, main > div{margin-bottom:24px}
+  .tl{display:block}
+  .job{display:block;margin-bottom:16px;break-inside:avoid;page-break-inside:avoid}
+  section:has(.tl){break-before:page;page-break-before:always}
+  section:has(.svc),section:has(.two),section:has(.refs),.pgroup{break-inside:avoid;page-break-inside:avoid}
+  .ai-grid,.proj,.steps,.svc,.refs,.two,.stats{display:block;font-size:0}
+  .ai-grid > *,.proj > *,.steps > *,.svc > *,.two > *,.stats > *,.refs > *{display:inline-block;vertical-align:top;font-size:12.4px;box-sizing:border-box;margin:0 10px 10px 0}
+  .ai-grid > *,.proj > *,.steps > *,.svc > *,.two > *,.stats > *{width:calc(50% - 5px)}
+  .ai-grid > :nth-child(2n),.proj > :nth-child(2n),.steps > :nth-child(2n),.svc > :nth-child(2n),.two > :nth-child(2n),.stats > :nth-child(2n){margin-right:0}
+  .refs > *{width:calc((100% - 20px) / 3)}
+  .refs > :nth-child(3n){margin-right:0}
+  .pcard,.ai-card,.refs div,.steps div,.svc div,.stat,.certs li{break-inside:avoid;page-break-inside:avoid}
+  .pcard p,.pcard a,.ai-card p{overflow-wrap:anywhere}
+}
 </style>
 
 </head><body>
@@ -373,12 +396,6 @@ p{margin:0 0 10px;max-width:72ch}
         <div><b>Büyük veri ve yüksek performans</b><span>Kafka, RabbitMQ, Redis, Elasticsearch, darboğaz optimizasyonu</span></div>
         <div><b>Entegrasyon ve API geliştirme</b><span>Pazaryeri, kargo, B2B/B2C, ASP.NET Web API</span></div>
         <div><b>Teknik liderlik ve mentorluk</b><span>Kod inceleme, SOLID ve test eğitimi, DevOps iyileştirmeleri</span></div>
-      </div>
-      <div class="steps">
-        <div><b>Keşif</b> · ihtiyacı ve mevcut sistemi anlama</div>
-        <div><b>Analiz</b> · yol haritası ve öncelikler</div>
-        <div><b>Uygulama</b> · ekiple birlikte geliştirme</div>
-        <div><b>Teslim</b> · dokümantasyon ve destek</div>
       </div>
     </section>
 
