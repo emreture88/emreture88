@@ -18,6 +18,19 @@ Bursa'da yaşayan bir yazılım geliştiriciyim. 2011'de lisedeyken Elvin Teksti
 - **Ayen Software:** N11, Hepsiburada, GittiGidiyor, Sahibinden, Cimri, PrestaShop ve UPS Kargo entegrasyonları.
 - **Sağlık:** Doktor kontrolünde zatürre tahmini ve B12 eksikliği tespiti gibi makine öğrenmesi çalışmaları.
 
+## Açık kaynak projelerim
+
+İş yerinde yaptığım işlerin fikirlerini, şirket kodu ve verisi kullanmadan, sıfırdan ve örnek veriyle yazdığım projeler. Hepsinde Türkçe, öğretici kod açıklamaları ve Docker ile kurulum var.
+
+| Proje | Ne yapıyor | Teknoloji |
+|---|---|---|
+| [SmartEntry.NET](https://github.com/emreture88/SmartEntry.NET) | Kullanıcının veri giriş alışkanlığını öğrenir, daha pratik yolu önerir, hatalı olabilecek girişte önceden uyarır | .NET, Qdrant, Ollama, OpenAI |
+| [PromptTasks](https://github.com/emreture88/PromptTasks) | Doğal dille yazılan isteği araç çağırma ile uygulamanın içinde yürüten asistan; veri değiştiren işlerde onay ister | ASP.NET Core, OpenAI, Ollama, EF Core |
+| [DBSchemaSense](https://github.com/emreture88/DBSchemaSense) | Doğal dilden SQL; yabancı anahtarları izleyerek join'li sorgular, salt-okunur çalıştırma | Python, Qdrant, Ollama, OpenAI, MySQL |
+| [FactoryStream](https://github.com/emreture88/FactoryStream) | Fabrika robotlarından gelen telemetriyi uçtan uca işleyen veri hattı | .NET, Kafka, Elasticsearch, Kibana, RabbitMQ |
+| [sahaoku](https://github.com/emreture88/sahaoku) | Modbus TCP'den cihaz okuma ve milyonlarca satırlık ölçüm dosyasını sabit bellekle özetleme | Rust, Tokio |
+| [Eksi operatörü olmadan çıkarma](https://github.com/emreture88/SubtractionWithoutUsingTheMinusOperator) | Sadece bit işlemleriyle çıkarma; yarım çıkarıcı ve ikiye tümleyen anlatımı | C# |
+
 ## Kullandıklarım
 
 | | |
