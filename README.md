@@ -29,6 +29,10 @@ Bursa'da yaşayan bir yazılım geliştiriciyim. 2011'de lisedeyken Elvin Teksti
 | [DBSchemaSense](https://github.com/emreture88/DBSchemaSense) | Doğal dilden SQL; yabancı anahtarları izleyerek join'li sorgular, salt-okunur çalıştırma | Python, Qdrant, Ollama, OpenAI, MySQL |
 | [FactoryStream](https://github.com/emreture88/FactoryStream) | Fabrika robotlarından gelen telemetriyi uçtan uca işleyen veri hattı | .NET, Kafka, Elasticsearch, Kibana, RabbitMQ |
 | [sahaoku](https://github.com/emreture88/sahaoku) | Modbus TCP'den cihaz okuma ve milyonlarca satırlık ölçüm dosyasını sabit bellekle özetleme | Rust, Tokio |
+| [OrderFlow](https://github.com/emreture88/OrderFlow) | Sipariş, stok ve sevkiyat servisleriyle mikroservis örneği; olaylarla haberleşme, outbox, önbellek ve izleme | .NET 8, YARP, RabbitMQ, MassTransit, Redis, PostgreSQL |
+| [EnterpriseStarter](https://github.com/emreture88/EnterpriseStarter) | Ekiplerin aynı standartta proje açması için `dotnet new` şablonu: katmanlı yapı, ortak altyapı, testler | .NET 8, EF Core, Dapper, xUnit |
+| [EnergyWatch](https://github.com/emreture88/EnergyWatch) | Enerji sayaçlarını Modbus TCP ile okuyup kaydeden, canlı panoda gösteren ve tüketim raporu çıkaran sistem | .NET 8, Modbus, PostgreSQL, SignalR |
+| [RustInterop.NET](https://github.com/emreture88/RustInterop.NET) | Rust'ta yazılmış bir kütüphaneyi .NET'ten güvenli çağırma; bellek sahipliği ve gerçek benchmark | Rust, .NET 8, FFI |
 | [Eksi operatörü olmadan çıkarma](https://github.com/emreture88/SubtractionWithoutUsingTheMinusOperator) | Sadece bit işlemleriyle çıkarma; yarım çıkarıcı ve ikiye tümleyen anlatımı | C# |
 
 ## Kullandıklarım
